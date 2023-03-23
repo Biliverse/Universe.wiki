@@ -23,7 +23,7 @@
     2. 在`BoxJs`的配置面板中进行个性化设置:
       1. 浏览器访问[BoxJs.com](http://boxjs.com)
       2. 在[`应用`](http://boxjs.com/#/app)页面点开`📺 BiliBili`折叠
-      3. 在`📺 BiliBili: Global`根据需要填写您的设置信息
+      3. 在[`📺 BiliBili: Global`](http://boxjs.com/#/app/BiliBili.Global)根据需要填写您的设置信息
 
 ## 安装链接
 ### 正式版
