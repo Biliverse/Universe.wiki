@@ -24,13 +24,16 @@
 ## 安装链接
 ### 正式版
   * Loon:
-    * [BiliBili.Global.plugin](../blob/main/plugin/BiliBili.Global.plugin?raw=true "📺 BiliBili: Global")
+    * 🆕点击一键安装: [DualSubs.plugin](https://api.boxjs.app/loon/import?plugin=https://raw.githubusercontent.com/DualSubs/DualSubs/main/plugin/DualSubs.plugin "🍿 DualSubs for 🎦 Streaming Media Platform") 
+    * `插件`链接: [BiliBili.Global.plugin](../raw/main/plugin/BiliBili.Global.plugin "📺 BiliBili: Global")
   * Quantumult X:
-    * [BiliBili.Global.snippet](../blob/main/snippet/BiliBili.Global.snippet?raw=true "📺 BiliBili: Global")
-  * Surge:
-    * [BiliBili.Global.sgmodule](../blob/main/sgmodule/BiliBili.Global.sgmodule?raw=true "📺 BiliBili: Global")
+    * 🆕点击一键安装: [DualSubs.qxrewrite](https://api.boxjs.app/quanx/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FDualSubs%2FDualSubs%2Fmain%2Fqxrewrite%2FDualSubs.qxrewrite%3Fraw%3Dtrue%2Ctag%3D%EF%BF%BD%EF%BF%BD%20DualSubs%20for%20%EF%BF%BD%EF%BF%BD%20Streaming%20Media%20Platform%22%5D%7D "🍿 DualSubs for 🎦 Streaming Media Platform")
+    * `重写`链接: [BiliBili.Global.snippet](../raw/main/snippet/BiliBili.Global.snippet "📺 BiliBili: Global")
+  * Surge(Shadowrocket):
+    * 🆕点击一键安装(Shadowrocket): [DualSubs.sgmodule](https://api.boxjs.app/shadowrocket/install?module=https://raw.githubusercontent.com/DualSubs/DualSubs/main/sgmodule/DualSubs.sgmodule "🍿 DualSubs for 🎦 Streaming Media Platform")
+    * `模块`链接: [BiliBili.Global.sgmodule](../raw/main/sgmodule/BiliBili.Global.sgmodule "📺 BiliBili: Global")
   * Stash:
-    * [BiliBili.Global.stoverride](../blob/main/stoverride/BiliBili.Global.stoverride?raw=true "📺 BiliBili: Global")
+    * `覆写`链接: [BiliBili.Global.stoverride](../raw/main/stoverride/BiliBili.Global.stoverride "📺 BiliBili: Global")
 ### 🧪测试版
   * Surge:
-    * [BiliBili.Global.beta.sgmodule](../blob/main/sgmodule/BiliBili.Global.beta.sgmodule?raw=true "📺 BiliBili: Global")
+    * `模块`链接: [BiliBili.Global.beta.sgmodule](../raw/main/sgmodule/BiliBili.Global.beta.sgmodule "📺 BiliBili: Global")
