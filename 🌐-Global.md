@@ -30,7 +30,7 @@
   * Surge:
     * [BiliBili.Global.sgmodule](../blob/main/sgmodule/BiliBili.Global.sgmodule?raw=true "📺 BiliBili: Global")
   * Stash:
-    * [BiliBili.Global.stoverride](../blob/main/sgmodule/BiliBili.Global.stoverride?raw=true "📺 BiliBili: Global")
+    * [BiliBili.Global.stoverride](../blob/main/stoverride/BiliBili.Global.stoverride?raw=true "📺 BiliBili: Global")
 ### 🧪测试版
   * Surge:
     * [BiliBili.Global.beta.sgmodule](../blob/main/sgmodule/BiliBili.Global.beta.sgmodule?raw=true "📺 BiliBili: Global")
