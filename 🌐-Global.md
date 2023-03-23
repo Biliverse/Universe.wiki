@@ -13,13 +13,17 @@
     * 务必与代理软件策略相对应
 
 ## 使用方式
-### 配合`BoxJs`及订阅使用
-  * 安装`BoxJs`插件:    
-    * Loon: [boxjs.rewrite.loon.plugin](https://github.com/chavyleung/scripts/raw/master/box/rewrite/boxjs.rewrite.loon.plugin "BoxJs")
-    * Quantumult X: [boxjs.rewrite.quanx.conf](https://github.com/chavyleung/scripts/raw/master/box/rewrite/boxjs.rewrite.quanx.conf "BoxJs")
-    * Surge: [boxjs.rewrite.surge.sgmodule](https://github.com/chavyleung/scripts/raw/master/box/rewrite/boxjs.rewrite.surge.sgmodule "BoxJs")
-  * 导入本项目订阅: [BilBili.boxjs.json](../blob/main/box/BilBili.boxjs.json?raw=true "📺 BiliBili")
-  * 在`应用`-`📺 BiliBili`-`📺 BiliBili: Global`中填写您的设置信息
+### 配置方法
+  * 方法1: 直接使用
+    * 采用默认配置
+      * 待定
+  * 方法2: 配合`BoxJs`及订阅使用
+    1. 安装`BoxJs`插件并更新引用资源或脚本:
+       * 安装方法及下载链接详见: [🧰 BoxJs](./🧰-BoxJs)
+    2. 在`BoxJs`的配置面板中进行个性化设置:
+      1. 浏览器访问[BoxJs.com](http://boxjs.com)
+      2. 在[`应用`](http://boxjs.com/#/app)页面点开`📺 BiliBili`折叠
+      3. 在`📺 BiliBili: Global`根据需要填写您的设置信息
 
 ## 安装链接
 ### 正式版
