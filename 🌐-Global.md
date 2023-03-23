@@ -18,7 +18,7 @@
     * Loon: [boxjs.rewrite.loon.plugin](https://github.com/chavyleung/scripts/raw/master/box/rewrite/boxjs.rewrite.loon.plugin "BoxJs")
     * Quantumult X: [boxjs.rewrite.quanx.conf](https://github.com/chavyleung/scripts/raw/master/box/rewrite/boxjs.rewrite.quanx.conf "BoxJs")
     * Surge: [boxjs.rewrite.surge.sgmodule](https://github.com/chavyleung/scripts/raw/master/box/rewrite/boxjs.rewrite.surge.sgmodule "BoxJs")
-  * 导入本项目订阅: [BilBili.boxjs.json](./box/BilBili.boxjs.json?raw=true "📺 BiliBili")
+  * 导入本项目订阅: [BilBili.boxjs.json](../blob/main/box/BilBili.boxjs.json?raw=true "📺 BiliBili")
   * 在`应用`-`📺 BiliBili`-`📺 BiliBili: Global`中填写您的设置信息
 
 ## 安装链接
