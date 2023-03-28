@@ -29,6 +29,7 @@
 ## 安装链接
 ### 正式版
   * Loon:
+    * 需要[3.0.6(534)](https://t.me/LoonNews/948)及以上版本
     * 🆕点击一键安装: [BiliBili.Global.plugin](https://api.boxjs.app/loon/import?plugin=https://raw.githubusercontent.com/VirgilClyne/BiliBili/main/plugin/BiliBili.Global.plugin "📺 BiliBili: Global") 
     * `插件`链接: [BiliBili.Global.plugin](../raw/main/plugin/BiliBili.Global.plugin "📺 BiliBili: Global")
   * Quantumult X:
