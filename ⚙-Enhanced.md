@@ -71,7 +71,7 @@
 ## 安装链接
 ### 正式版
   * Loon:
-    * 🆕点击一键安装: [BiliBili.Enhanced.plugin](https://api.boxjs.app/loon/import?plugin=https://raw.githubusercontent.com/VirgilClyne/BiliBili/main/plugin/BiliBili.Enhanced.plugin "📺 BiliBili: Enhanced") 
+    * 🆕点击一键安装: [BiliBili.Enhanced.plugin](https://api.boxjs.app/loon/import?plugin=https://raw.githubusercontent.com/BiliUniverse/Enhanced/main/modules/BiliBili.Enhanced.plugin "📺 BiliBili: Enhanced") 
     * `插件`链接: [BiliBili.Enhanced.plugin](../raw/main/plugin/BiliBili.Enhanced.plugin "📺 BiliBili: Enhanced")
   * Quantumult X:
     * 🆕点击一键安装: [BiliBili.Enhanced.snippet](https://api.boxjs.app/quanx/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FVirgilClyne%2FBiliBili%2Fmain%2Fsnippet%2FBiliBili.Enhanced.snippet%3Fraw%3Dtrue%2Ctag%3D%EF%BF%BD%EF%BF%BD%20BiliBili%3A%20Enhanced%22%5D%7D "📺 BiliBili: Enhanced")
