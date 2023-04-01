@@ -50,7 +50,7 @@
   * Loon:
     * 需要[3.0.6(534)](https://t.me/LoonNews/948)及以上版本
     * 🆕点击一键安装: [BiliBili.Global.plugin](https://api.boxjs.app/loon/import?plugin=https://raw.githubusercontent.com/BiliUniverse/Global/main/modules/BiliBili.Global.plugin "📺 BiliBili: Global") 
-    * `插件`链接: [BiliBili.Global.plugin](./Global./raw/main/modules/BiliBili.Global.plugin "📺 BiliBili: Global")
+    * `插件`链接: [BiliBili.Global.plugin](./Global/./raw/main/modules/BiliBili.Global.plugin "📺 BiliBili: Global")
   * Quantumult X:
     * `Quantumult X`不完全支持
     * 🆕点击一键安装: [BiliBili.Global.snippet](https://api.boxjs.app/quanx/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FBiliUniverse%2FGlobal%2Fmain%2Fmodules%2FBiliBili.Global.snippet%3Fraw%3Dtrue%2Ctag%3D%EF%BF%BD%EF%BF%BD%20BiliBili%3A%20Global%22%5D%7D "📺 BiliBili: Global")
