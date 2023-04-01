@@ -22,4 +22,4 @@
     * [📺 BiliBili](http://boxjs.com/#/sub/add/https%3A%2F%2Fgithub.com%2FVirgilClyne%2FBiliBili%2Fraw%2Fmain%2Fbox%2FBiliBili.boxjs.json "📺 BiliBili")
   * 方法二: 复制粘贴导入(传统，安装`BoxJs`后复制导入)
     * 浏览器访问[BoxJs.com](http://boxjs.com)，在[`订阅`](http://boxjs.com/#/sub)页面点击`+`复制粘贴添加本项目订阅链接
-    * [BiliBili.boxjs.json](../raw/main/box/BiliBili "📺 BiliBili")
+    * [BiliBili.boxjs.json](https://github.com/BiliUniverse/BoxJs/raw/main/BiliBili.boxjs.json "📺 BiliBili")
