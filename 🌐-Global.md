@@ -64,4 +64,4 @@
     * `覆写`链接: [BiliBili.Global.stoverride](https://github.com/BiliUniverse/Global/raw/main/modules/BiliBili.Global.stoverride "📺 BiliBili: Global")
 ### 🧪测试版
   * Surge:
-    * `模块`链接: [BiliBili.Global.beta.sgmodule](https://github.com/BiliUniverse/Global/raw/main/modules/BiliBili.Global.beta.sgmodule "📺 BiliBili: Global")
+    * `模块`链接: [BiliBili.Global.beta.sgmodule](https://github.com/BiliUniverse/Global/raw/beta/modules/BiliBili.Global.beta.sgmodule "📺 BiliBili: Global")
