@@ -83,4 +83,4 @@
     * `覆写`链接: [BiliBili.Enhanced.stoverride](https://github.com/BiliUniverse/Enhanced/raw/main/modules/BiliBili.Enhanced.stoverride "📺 BiliBili: Enhanced")
 ### 🧪测试版
   * Surge:
-    * `模块`链接: [BiliBili.Enhanced.beta.sgmodule](https://github.com/BiliUniverse/Enhanced/raw/be ta/modules/BiliBili.Enhanced.beta.sgmodule "📺 BiliBili: Enhanced β")
+    * `模块`链接: [BiliBili.Enhanced.beta.sgmodule](https://github.com/BiliUniverse/Enhanced/raw/beta/modules/BiliBili.Enhanced.beta.sgmodule "📺 BiliBili: Enhanced β")
