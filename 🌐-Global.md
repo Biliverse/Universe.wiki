@@ -55,12 +55,13 @@
     * 🆕点击一键安装: [BiliBili.Global.plugin](https://api.boxjs.app/loon/import?plugin=https://raw.githubusercontent.com/BiliUniverse/Global/main/modules/BiliBili.Global.plugin "📺 BiliBili: Global") 
     * `插件`链接: [BiliBili.Global.plugin](https://github.com/BiliUniverse/Global/raw/main/modules/BiliBili.Global.plugin "📺 BiliBili: Global")
   * Quantumult X:
-    * ❌`Quantumult X`不支持
+    * ❌`Quantumult X`暂不支持，请等待开发者修复
     * ~~🆕点击一键安装: [BiliBili.Global.snippet](https://api.boxjs.app/quanx/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FBiliUniverse%2FGlobal%2Fmain%2Fmodules%2FBiliBili.Global.snippet%3Fraw%3Dtrue%2Ctag%3D%EF%BF%BD%EF%BF%BD%20BiliBili%3A%20Global%22%5D%7D "📺 BiliBili: Global")~~
     * ~~`重写`链接: [BiliBili.Global.snippet](https://github.com/BiliUniverse/Global/raw/main/modules/BiliBili.Global.snippet "📺 BiliBili: Global")~~
   * Surge(Shadowrocket):
     * ❓`Shadowrocket`支持情况不明
-    * ☑️`Surge`不完全支持（APP端番剧首次打开时，无法应用地区查询结果，需来回切换一下集数,此情况只在每个番剧首次打开时出现）
+    * ☑️`Surge`不完全支持，请等待开发者修复
+      * APP端番剧首次打开时，无法应用地区查询结果，需来回切换一下集数（此情况只在每个番剧首次打开时出现）
     * 🆕点击一键安装(Shadowrocket): [BiliBili.Global.sgmodule](https://api.boxjs.app/shadowrocket/install?module=https://raw.githubusercontent.com/BiliUniverse/Global/main/modules/BiliBili.Global.sgmodule "📺 BiliBili: Global")
     * `模块`链接: [BiliBili.Global.sgmodule](https://github.com/BiliUniverse/Global/raw/main/modules/BiliBili.Global.sgmodule "📺 BiliBili: Global")
   * Stash:
