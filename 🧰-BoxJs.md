@@ -21,9 +21,9 @@
 
 # 订阅链接
   * 方法一: 🆕点击一键订阅(推荐，安装`BoxJs`后点击导入)
-    * [🪐 BiliUniverse: 📺 BiliBili](http://boxjs.com/#/sub/add/https%3A%2F%2Fgithub.com%2FBiliUniverse%2FBoxJs%2Fraw%2Fmain%2FBiliBili.boxjs.json "🪐 BiliUniverse: 📺 BiliBili")
-    * ~~[🪐 BiliUniverse: 📺 BiliIntl](http://boxjs.com/#/sub/add/https%3A%2F%2Fgithub.com%2FBiliUniverse%2FBoxJs%2Fraw%2Fmain%2FBiliBili.boxjs.json "🪐 BiliUniverse: 📺 BiliIntl")~~ (未发布)
+    * 中港澳台版: [🪐 BiliUniverse: 📺 BiliBili](http://boxjs.com/#/sub/add/https%3A%2F%2Fgithub.com%2FBiliUniverse%2FBoxJs%2Fraw%2Fmain%2FBiliBili.boxjs.json "🪐 BiliUniverse: 📺 BiliBili")
+    * 国际版: ~~[🪐 BiliUniverse: 📺 BiliIntl](http://boxjs.com/#/sub/add/https%3A%2F%2Fgithub.com%2FBiliUniverse%2FBoxJs%2Fraw%2Fmain%2FBiliBili.boxjs.json "🪐 BiliUniverse: 📺 BiliIntl")~~ (未发布)
   * 方法二: 复制粘贴导入(传统，安装`BoxJs`后复制导入)
     * 浏览器访问[BoxJs.com](http://boxjs.com)，在[`订阅`](http://boxjs.com/#/sub)页面点击`+`复制粘贴添加本项目订阅链接
-    * [BiliBili.boxjs.json](https://github.com/BiliUniverse/BoxJs/raw/main/BiliBili.boxjs.json "🪐 BiliUniverse: 📺 BiliBili")
-    * ~~[BiliIntl.boxjs.json](https://github.com/BiliUniverse/BoxJs/raw/main/BiliIntl.boxjs.json "🪐 BiliUniverse: 📺 BiliIntl")~~ (未发布)
+    * 中港澳台版: [BiliBili.boxjs.json](https://github.com/BiliUniverse/BoxJs/raw/main/BiliBili.boxjs.json "🪐 BiliUniverse: 📺 BiliBili")
+    * 国际版: ~~[BiliIntl.boxjs.json](https://github.com/BiliUniverse/BoxJs/raw/main/BiliIntl.boxjs.json "🪐 BiliUniverse: 📺 BiliIntl")~~ (未发布)
