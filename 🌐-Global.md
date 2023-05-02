@@ -56,10 +56,12 @@
     * `插件`链接: [BiliBili.Global.plugin](https://github.com/BiliUniverse/Global/raw/main/modules/BiliBili.Global.plugin "📺 BiliBili: Global")
   * Quantumult X:
     * ☑️需要1.4.0 (783)及以上版本
+      * 因APP限制，脚本运行于兼容模式，可能无法获取地区限制番剧的剧集列表
     * 🆕点击一键安装: [BiliBili.Global.snippet](https://api.boxjs.app/quanx/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fgithub.com%2FBiliUniverse%2FGlobal%2Fraw%2Fmain%2Fmodules%2FBiliBili.Global.snippet%2Ctag%3D%F0%9F%93%BA%20BiliBili%3A%20%F0%9F%8C%90%20Global%22%5D%7D "📺 BiliBili: Global")
     * `重写`链接: [BiliBili.Global.snippet](https://github.com/BiliUniverse/Global/raw/main/modules/BiliBili.Global.snippet "📺 BiliBili: Global")
   * Surge(Shadowrocket):
     * ☑️`Shadowrocket`需要2.2.29 (1925)及以上版本
+      * 因APP限制，脚本运行于兼容模式，可能无法获取地区限制番剧的剧集列表
     * ✅`Surge`需要5.20.0 (2701)及以上版本
     * 🆕点击一键安装(Shadowrocket): [BiliBili.Global.sgmodule](https://api.boxjs.app/shadowrocket/install?module=https://raw.githubusercontent.com/BiliUniverse/Global/main/modules/BiliBili.Global.sgmodule "📺 BiliBili: Global")
     * `模块`链接: [BiliBili.Global.sgmodule](https://github.com/BiliUniverse/Global/raw/main/modules/BiliBili.Global.sgmodule "📺 BiliBili: Global")
