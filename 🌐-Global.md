@@ -61,7 +61,6 @@
   * Surge(Shadowrocket):
     * ☑️`Shadowrocket`需要2.2.29 (1925)及以上版本
     * ✅`Surge`需要5.20.0 (2701)及以上版本
-      * APP端番剧首次打开时，无法应用地区查询结果，需来回切换一下集数（此情况只在每个番剧首次打开时出现）
     * 🆕点击一键安装(Shadowrocket): [BiliBili.Global.sgmodule](https://api.boxjs.app/shadowrocket/install?module=https://raw.githubusercontent.com/BiliUniverse/Global/main/modules/BiliBili.Global.sgmodule "📺 BiliBili: Global")
     * `模块`链接: [BiliBili.Global.sgmodule](https://github.com/BiliUniverse/Global/raw/main/modules/BiliBili.Global.sgmodule "📺 BiliBili: Global")
   * Stash:
