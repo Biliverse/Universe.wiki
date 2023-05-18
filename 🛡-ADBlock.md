@@ -23,22 +23,22 @@
 ## 安装链接
 ### 正式版
   * Loon:
-    * 🆕点击一键安装: [BiliBili.ADBlock.plugin](https://api.boxjs.app/loon/import?plugin=https://raw.githubusercontent.com/BiliUniverse/Enhanced/main/modules/BiliBili.ADBlock.plugin "📺 BiliBili: 🛡️ ADBlock") 
-    * `插件`链接: [BiliBili.ADBlock.plugin](https://github.com/BiliUniverse/Enhanced/raw/main/modules/BiliBili.ADBlock.plugin "📺 BiliBili: 🛡️ ADBlock")
+    * 🆕点击一键安装: [BiliBili.ADBlock.plugin](https://api.boxjs.app/loon/import?plugin=https://raw.githubusercontent.com/BiliUniverse/ADBlock/main/modules/BiliBili.ADBlock.plugin "📺 BiliBili: 🛡️ ADBlock") 
+    * `插件`链接: [BiliBili.ADBlock.plugin](https://github.com/BiliUniverse/ADBlock/raw/main/modules/BiliBili.ADBlock.plugin "📺 BiliBili: 🛡️ ADBlock")
   * Quantumult X:
-    * 🆕点击一键安装: [BiliBili.ADBlock.snippet](https://api.boxjs.app/quanx/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fgithub.com%2FBiliUniverse%2FEnhanced%2Fraw%2Fmain%2Fmodules%2FBiliBili.ADBlock.snippet%2Ctag%3D%F0%9F%93%BA%20BiliBili%3A%20%E2%9A%99%EF%B8%8F%20Enhanced%22%5D%7D "📺 BiliBili: 🛡️ ADBlock")
-    * `重写`链接: [BiliBili.ADBlock.snippet](https://github.com/BiliUniverse/Enhanced/raw/main/modules/BiliBili.ADBlock.snippet "📺 BiliBili: 🛡️ ADBlock")
+    * 🆕点击一键安装: [BiliBili.ADBlock.snippet](https://api.boxjs.app/quanx/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fgithub.com%2FBiliUniverse%2FADBlock%2Fraw%2Fmain%2Fmodules%2FBiliBili.ADBlock.snippet%2Ctag%3D%F0%9F%93%BA%20BiliBili%3A%20%E2%9A%99%EF%B8%8F%20Enhanced%22%5D%7D "📺 BiliBili: 🛡️ ADBlock")
+    * `重写`链接: [BiliBili.ADBlock.snippet](https://github.com/BiliUniverse/ADBlock/raw/main/modules/BiliBili.ADBlock.snippet "📺 BiliBili: 🛡️ ADBlock")
   * Surge(Shadowrocket):
-    * 🆕点击一键安装(Shadowrocket): [BiliBili.ADBlock.sgmodule](https://api.boxjs.app/shadowrocket/install?module=https://raw.githubusercontent.com/BiliUniverse/Enhanced/main/modules/BiliBili.ADBlock.sgmodule "📺 BiliBili: 🛡️ ADBlock")
-    * `模块`链接: [BiliBili.ADBlock.sgmodule](https://github.com/BiliUniverse/Enhanced/raw/main/modules/BiliBili.ADBlock.sgmodule "📺 BiliBili: 🛡️ ADBlock")
+    * 🆕点击一键安装(Shadowrocket): [BiliBili.ADBlock.sgmodule](https://api.boxjs.app/shadowrocket/install?module=https://raw.githubusercontent.com/BiliUniverse/ADBlock/main/modules/BiliBili.ADBlock.sgmodule "📺 BiliBili: 🛡️ ADBlock")
+    * `模块`链接: [BiliBili.ADBlock.sgmodule](https://github.com/BiliUniverse/ADBlock/raw/main/modules/BiliBili.ADBlock.sgmodule "📺 BiliBili: 🛡️ ADBlock")
   * Stash:
-    * `覆写`链接: [BiliBili.ADBlock.stoverride](https://github.com/BiliUniverse/Enhanced/raw/main/modules/BiliBili.ADBlock.stoverride "📺 BiliBili: 🛡️ ADBlock")
+    * `覆写`链接: [BiliBili.ADBlock.stoverride](https://github.com/BiliUniverse/ADBlock/raw/main/modules/BiliBili.ADBlock.stoverride "📺 BiliBili: 🛡️ ADBlock")
 ### 🧪测试版
   * Loon:
-    * `插件`链接: [BiliBili.ADBlock.plugin](https://github.com/BiliUniverse/Enhanced/raw/beta/modules/BiliBili.ADBlock.beta.plugin "📺 BiliBili: 🛡️ ADBlock β")
+    * `插件`链接: [BiliBili.ADBlock.plugin](https://github.com/BiliUniverse/ADBlock/raw/beta/modules/BiliBili.ADBlock.beta.plugin "📺 BiliBili: 🛡️ ADBlock β")
   * Quantumult X:
-    * `重写`链接: [BiliBili.ADBlock.snippet](https://github.com/BiliUniverse/Enhanced/raw/beta/modules/BiliBili.ADBlock.beta.snippet "📺 BiliBili: 🛡️ ADBlock β")
+    * `重写`链接: [BiliBili.ADBlock.snippet](https://github.com/BiliUniverse/ADBlock/raw/beta/modules/BiliBili.ADBlock.beta.snippet "📺 BiliBili: 🛡️ ADBlock β")
   * Surge:
-    * `模块`链接: [BiliBili.ADBlock.beta.sgmodule](https://github.com/BiliUniverse/Enhanced/raw/beta/modules/BiliBili.ADBlock.beta.sgmodule "📺 BiliBili: 🛡️ ADBlock β")
+    * `模块`链接: [BiliBili.ADBlock.beta.sgmodule](https://github.com/BiliUniverse/ADBlock/raw/beta/modules/BiliBili.ADBlock.beta.sgmodule "📺 BiliBili: 🛡️ ADBlock β")
   * Stash:
-    * `覆写`链接: [BiliBili.ADBlock.stoverride](https://github.com/BiliUniverse/Enhanced/raw/beta/modules/BiliBili.ADBlock.beta.stoverride "📺 BiliBili: 🛡️ ADBlock β")
+    * `覆写`链接: [BiliBili.ADBlock.stoverride](https://github.com/BiliUniverse/ADBlock/raw/beta/modules/BiliBili.ADBlock.beta.stoverride "📺 BiliBili: 🛡️ ADBlock β")
