@@ -1,5 +1,7 @@
 ```
-⚠️Bilibili app所使用的gRPC接口已移除HTTP/1.1兼容性，仅保留HTTP/2协议支持，因为Shadowrocket，Quantumult X不支持MitM over HTTP/2，此模块已不再支持Shadowrocket，Quantumult X，其余模块不受影响
+⚠️Bilibili app所使用的gRPC接口已移除HTTP/1.1兼容性，仅保留HTTP/2协议支持
+因为Shadowrocket，Quantumult X不支持MitM over HTTP/2
+此模块已不再支持Shadowrocket，Quantumult X，其余模块不受影响
 ```
 ```
 ⚠️注意：使用前请务必检查`默认配置`是否与您的实际情况相符
