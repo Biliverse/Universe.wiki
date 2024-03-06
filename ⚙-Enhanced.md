@@ -82,6 +82,7 @@
     * `重写`链接: [BiliBili.Enhanced.snippet](https://github.com/BiliUniverse/Enhanced/raw/main/modules/BiliBili.Enhanced.snippet "📺 BiliBili: ⚙ Enhanced")
   * Surge(Shadowrocket):
     * 🆕点击一键安装(Shadowrocket): [BiliBili.Enhanced.sgmodule](https://api.boxjs.app/shadowrocket/install?module=https://raw.githubusercontent.com/BiliUniverse/Enhanced/main/modules/BiliBili.Enhanced.sgmodule "📺 BiliBili: ⚙ Enhanced")
+    * 🆕点击一键安装(Surge): [BiliBili.Enhanced.sgmodule](https://api.boxjs.app/surge/install-module?url=https://github.com/BiliUniverse/Enhanced/raw/main/sgmodule/BiliBili.Enhanced.sgmodule "📺 BiliBili: ⚙ Enhanced")
     * `模块`链接: [BiliBili.Enhanced.sgmodule](https://github.com/BiliUniverse/Enhanced/raw/main/modules/BiliBili.Enhanced.sgmodule "📺 BiliBili: ⚙ Enhanced")
   * Stash:
       * 🆕点击一键安装: [BiliBili.Enhanced.stoverride](https://link.stash.ws/install-override/github.com/BiliUniverse/Enhanced/raw/main/modules/BiliBili.Enhanced.stoverride "📺 BiliBili: ⚙ Enhanced")
