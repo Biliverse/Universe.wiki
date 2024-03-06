@@ -75,6 +75,7 @@
         * ~~首次进入番剧，无法探测当前剧集地区信息，需要切换一次集数或再进入一次~~
         * ~~`白色版`可能无法获取地区限制番剧的剧集列表~~
     * ~~🆕点击一键安装(Shadowrocket): [BiliBili.Global.sgmodule](https://api.boxjs.app/shadowrocket/install?module=https://raw.githubusercontent.com/BiliUniverse/Global/main/modules/BiliBili.Global.sgmodule "📺 BiliBili: 🌐 Global")~~
+    * 🆕点击一键安装(Surge): [BiliBili.Global.sgmodule](https://api.boxjs.app/surge/install-module?url=https://github.com/BiliUniverse/Global/raw/main/sgmodule/BiliBili.Global.sgmodule "📺 BiliBili: 🌐 Global")
     * `模块`链接: [BiliBili.Global.sgmodule](https://github.com/BiliUniverse/Global/raw/main/modules/BiliBili.Global.sgmodule "📺 BiliBili: 🌐 Global")
   * Stash:
     * ✅`Stash`需要2.2.0 (576)及以上版本
