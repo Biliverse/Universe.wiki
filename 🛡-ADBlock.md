@@ -49,6 +49,7 @@
     * `重写`链接: [BiliBili.ADBlock.snippet](https://github.com/BiliUniverse/ADBlock/raw/main/modules/BiliBili.ADBlock.snippet "📺 BiliBili: 🛡️ ADBlock")
   * Surge(Shadowrocket):
     * 🆕点击一键安装(Shadowrocket): [BiliBili.ADBlock.sgmodule](https://api.boxjs.app/shadowrocket/install?module=https://raw.githubusercontent.com/BiliUniverse/ADBlock/main/modules/BiliBili.ADBlock.sgmodule "📺 BiliBili: 🛡️ ADBlock")
+    * 🆕点击一键安装(Surge): [BiliBili.ADBlock.sgmodule](https://api.boxjs.app/surge/install-module?url=https://github.com/BiliUniverse/ADBlock/raw/main/sgmodule/BiliBili.ADBlock.sgmodule "📺 BiliBili: 🛡️ ADBlock")
     * `模块`链接: [BiliBili.ADBlock.sgmodule](https://github.com/BiliUniverse/ADBlock/raw/main/modules/BiliBili.ADBlock.sgmodule "📺 BiliBili: 🛡️ ADBlock")
   * Stash:
     * 🆕点击一键安装: [BiliBili.ADBlock.stoverride](https://link.stash.ws/install-override/github.com/BiliUniverse/ADBlock/raw/main/modules/BiliBili.ADBlock.stoverride "📺 BiliBili: 🛡️ ADBlock")
