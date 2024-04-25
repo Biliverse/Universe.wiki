@@ -45,7 +45,7 @@
   * 🆕点击一键安装: [BiliBili.ADBlock.plugin](https://api.boxjs.app/loon/import?plugin=https://raw.githubusercontent.com/BiliUniverse/ADBlock/main/modules/BiliBili.ADBlock.plugin "📺 BiliBili: 🛡️ ADBlock") 
   * `插件`链接: [BiliBili.ADBlock.plugin](https://github.com/BiliUniverse/ADBlock/raw/main/modules/BiliBili.ADBlock.plugin "📺 BiliBili: 🛡️ ADBlock")
 * Quantumult X:
-  * 🆕点击一键安装: [BiliBili.ADBlock.snippet](https://api.boxjs.app/quanx/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fgithub.com%2FBiliUniverse%2FADBlock%2Fraw%2Fmain%2Fmodules%2FBiliBili.ADBlock.snippet%2Ctag%3D%F0%9F%93%BA%20BiliBili%3A%20%E2%9A%99%EF%B8%8F%20Enhanced%22%5D%7D "📺 BiliBili: 🛡️ ADBlock")
+  * 🆕点击一键安装: [BiliBili.ADBlock.snippet](https://api.boxjs.app/quanx/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fgithub.com%2FBiliUniverse%2FADBlock%2Fraw%2Fmain%2Fmodules%2FBiliBili.ADBlock.snippet%2Ctag%3D%F0%9F%93%BA%20BiliBili%3A%20%F0%9F%9B%A1%20ADBlock%22%5D%7D "📺 BiliBili: 🛡️ ADBlock")
   * `重写`链接: [BiliBili.ADBlock.snippet](https://github.com/BiliUniverse/ADBlock/raw/main/modules/BiliBili.ADBlock.snippet "📺 BiliBili: 🛡️ ADBlock")
 * Surge:
   * 🆕点击一键安装: [BiliBili.ADBlock.sgmodule](https://api.boxjs.app/surge/install-module?url=https://github.com/BiliUniverse/ADBlock/raw/main/sgmodule/BiliBili.ADBlock.sgmodule "📺 BiliBili: 🛡️ ADBlock")
