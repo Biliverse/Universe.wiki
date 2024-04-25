@@ -84,6 +84,6 @@
   * ~~🆕点击一键安装: [BiliBili.Global.srmodule](https://api.boxjs.app/shadowrocket/install?module=https://raw.githubusercontent.com/BiliUniverse/Global/main/modules/BiliBili.Global.srmodule "📺 BiliBili: 🌐 Global")~~
   * `模块`链接: [BiliBili.Global.srmodule](https://github.com/BiliUniverse/Global/raw/main/modules/BiliBili.Global.srmodule "📺 BiliBili: 🌐 Global")
 
-### 🧪测试版
-  * Surge:
-    * `模块`链接: [BiliBili.Global.beta.sgmodule](https://github.com/BiliUniverse/Global/raw/beta/modules/BiliBili.Global.beta.sgmodule "📺 BiliBili: Global")
+## 🧪测试版
+* Surge:
+  * `模块`链接: [BiliBili.Global.beta.sgmodule](https://github.com/BiliUniverse/Global/raw/beta/modules/BiliBili.Global.beta.sgmodule "📺 BiliBili: Global")
